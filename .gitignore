@@ -1,0 +1,23 @@
+# 编译产物 / 中间文件
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# 构建目录
+bin/
+build/
+out/
+
+# 编辑器 / 系统
+.vs/
+.vscode/
+*.user
+Thumbs.db
+desktop.ini
+
+# 日志
+*.log
